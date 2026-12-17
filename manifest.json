@@ -1,0 +1,12 @@
+{
+  "display_name": "TavernSync 跨端同步",
+  "loading_order": 50,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "youchouxl",
+  "version": "1.2.0",
+  "homePage": "https://github.com/youchouxl/tavern-sync-ext",
+  "auto_update": false
+}
